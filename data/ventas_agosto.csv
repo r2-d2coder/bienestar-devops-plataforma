@@ -1,0 +1,8 @@
+id,fecha,producto,monto\n1,2026-07-05,Licencia Premium,1500\n2,2026-07-05,Soporte Oro,3000
+2026-07-05,Nueva_Venta,100.00
+2026-07-05,Venta_Final,500.00
+2026-07-05,Venta_Final_Exitosa,555.00
+2026-07-05,Carga_E2E_Exitosa,999.99
+2026-07-05,Carga_Final_Con_Fix,111.11
+2026-07-05,Carga_E2E_BucketFix,123.45
+2026-07-06,Carga_E2E_Victoria,777.77
